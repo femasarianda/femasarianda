@@ -64,7 +64,7 @@ Computer Engineering graduate from Universitas Diponegoro. I build web applicati
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=femasarianda&theme=dracula" height="150" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=femasarianda&layout=compact&card_width=320&langs_count=5&theme=dracula" height="150" alt="Top languages" />
+  <!-- <img src="https://github-readme-stats.vercel.app/api/top-langs?username=femasarianda&layout=compact&card_width=320&langs_count=5&theme=dracula" height="150" alt="Top languages" /> -->
 </p>
 
 ## Connect with me

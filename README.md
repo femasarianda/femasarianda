@@ -60,16 +60,6 @@ Computer Engineering graduate from Universitas Diponegoro. I build web applicati
 </tr>
 </table>
 
-## Weekly Coding Activity
-
-<!--START_SECTION:waka-->
-
-```txt
-No activity tracked
-```
-
-<!--END_SECTION:waka-->
-
 ## GitHub Stats
 
 <p align="center">
